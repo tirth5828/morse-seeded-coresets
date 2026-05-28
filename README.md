@@ -156,10 +156,7 @@ $$
 Approximate full-graph geodesics by
 
 $$
-\widehat d_L(i,j)=
-\|x_i-x_{a(i)}\|_2
-+ d_{G_L}(a(i),a(j))
-+ \|x_j-x_{a(j)}\|_2.
+\widehat d_L(i,j)= \|x_i-x_{a(i)}\|_2 + d_{G_L}(a(i),a(j)) + \|x_j-x_{a(j)}\|_2.
 $$
 
 Geodesic error is reported relative to the full kNN shortest-path distance:
@@ -167,10 +164,7 @@ Geodesic error is reported relative to the full kNN shortest-path distance:
 
 $$
 E_{\rm geo}(i,j)
-=
-\left|
-\frac{\widehat d_L(i,j)-d_G(i,j)}{d_G(i,j)}
-\right|.
+= \left|\frac{\widehat d_L(i,j)-d_G(i,j)}{d_G(i,j)}\right|.
 $$
 
 ### Boundary recall at top 10%

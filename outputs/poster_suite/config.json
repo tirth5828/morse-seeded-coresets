@@ -1,0 +1,25 @@
+{
+  "suite": "poster",
+  "out": "outputs\\poster_suite",
+  "datasets": [
+    "swiss_roll",
+    "moons",
+    "digits"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "n": 2500,
+  "m": 250,
+  "m_values": [],
+  "knn_k": 12,
+  "k_land": 12,
+  "num_pairs": 900,
+  "potential": "knn_radius",
+  "tau": 0.0,
+  "eps": 0.02,
+  "flow_mode": "all_downhill",
+  "include_scc_ablation": true
+}

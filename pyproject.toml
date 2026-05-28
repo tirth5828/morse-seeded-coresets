@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "morse-seeded-coresets"
+version = "0.1.0"
+description = "Morse/SCC-seeded landmark coreset experiments on kNN graphs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.9",
+    "scikit-learn>=1.2",
+    "pandas>=1.5",
+    "matplotlib>=3.6",
+]
+
+[project.scripts]
+morse-coresets = "morse_coresets.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

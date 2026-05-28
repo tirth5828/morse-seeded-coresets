@@ -1,0 +1,21 @@
+{
+  "suite": "quick",
+  "out": "/mnt/data/morse-seeded-coresets-repo/outputs/quick",
+  "datasets": [
+    "swiss_roll"
+  ],
+  "seeds": [
+    0
+  ],
+  "n": 800,
+  "m": 80,
+  "m_values": [],
+  "knn_k": 12,
+  "k_land": 12,
+  "num_pairs": 150,
+  "potential": "knn_radius",
+  "tau": 0.0,
+  "eps": 0.02,
+  "flow_mode": "all_downhill",
+  "include_scc_ablation": false
+}
